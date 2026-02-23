@@ -1,5 +1,11 @@
 # Threat Hunt: Unauthorized TOR Browser Usage
 
+## Tools & Technologies
+- Microsoft Defender for Endpoint (MDE)
+- Kusto Query Language (KQL)
+- Windows Endpoint Telemetry
+- GitHub Documentation Workflow
+
 ## Executive Summary
 
 This project documents a threat-hunting investigation focused on the **unauthorized installation and use of the TOR Browser** within a corporate Windows environment. The objective of the hunt was to identify indicators of policy violation, potential insider risk, and early-stage malicious behavior using **Microsoft Defender for Endpoint (MDE)** telemetry and **Kusto Query Language (KQL)** advanced hunting queries.
